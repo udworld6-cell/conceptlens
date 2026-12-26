@@ -1,0 +1,36 @@
+name: sync-project
+
+on:
+  push:
+    paths:
+      - '.github/workflows/sync-project.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download the project archive
+        run: |
+          set -euo pipefail
+          page="$(curl -fsSL -A 'Mozilla/5.0' 'https://tmpfiles.org/dl/wGA5qeBKxo8o/cl.tar.gz')"
+          link="$(printf '%s' "$page" | grep -oE 'https://tmpfiles\.org/dl/[0-9.a-f]+/wGA5qeBKxo8o/cl\.tar\.gz' | head -n 1)"
+          test -n "$link"
+          curl -fsSL -A 'Mozilla/5.0' -o /tmp/cl.tar.gz "$link"
+          echo 'd38a64b9e7d159c0296d119e8ea886d4f2d29c3ed55eefe799d88f106bf8439c  /tmp/cl.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/cl.tar.gz -C .
+      - name: Commit the project files
+        run: |
+          set -euo pipefail
+          git config user.name 'Udipta Patgiri'
+          git config user.email 'udworld6-cell@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'nothing to commit'; exit 0; fi
+          git commit -m 'Add ConceptLens app, offline ML model, content, tests and docs'
+          git push origin HEAD:main
