@@ -1,0 +1,241 @@
+text,label
+"A moving object stops when no force acts on it, because force is needed to keep it moving.",force_continuous_force
+"Agar ball ko lagatar push nahi karenge to wo ruk jayegi, force chahiye speed banaye rakhne ke liye.",force_continuous_force
+"The cycle slows down and stops when I stop pedaling, so it needs a continuous force to keep moving.",force_continuous_force
+"Force lagatar nahi lagega to object apne aap ruk jayega.",force_continuous_force
+"To move at constant velocity, a constant force must act on the body.",force_continuous_force
+"Constant speed ke liye bhi force zaroori hai, warna object stop ho jayega.",force_continuous_force
+"Balanced forces act only on objects at rest.",force_continuous_force
+"Balanced force ka matlab hai object rest me hai; move karne ke liye unbalanced force hamesha chahiye.",force_continuous_force
+"A rocket stops when its fuel runs out because no force pushes it anymore.",force_continuous_force
+"Rocket ka fuel khatam ho gaya to rocket ruk jayega kyunki force nahi hai.",force_continuous_force
+"A ball rolling on a frictionless floor will slow down because no force is pushing it.",force_continuous_force
+"Frictionless surface pe bhi ball dheere hote hote ruk jayegi kyunki koi force nahi lag raha.",force_continuous_force
+"If the net force is zero, the object must be at rest.",force_continuous_force
+"Zero net force means the object is not moving.",force_continuous_force
+"An object at rest has no forces acting on it.",force_continuous_force
+"Jo object rest me hai uspe koi force act nahi karta.",force_continuous_force
+"A book sliding on a frictionless table stops after some time as the push is removed.",force_continuous_force
+"Moving object ki speed banaye rakhne ke liye hamesha ek push ya pull lagana padta hai.",force_continuous_force
+"In space, a spacecraft will stop when its engines are switched off because no force acts on it.",force_continuous_force
+"A car moving at constant speed needs a continuous engine force to keep the same speed.",force_continuous_force
+"Motion ke liye force chahiye, speed constant rakhne ke liye bhi force chahiye.",force_continuous_force
+"If I apply a balanced force on a moving object, it will stop.",force_continuous_force
+"Balanced force lagne se object ruk jata hai.",force_continuous_force
+"Equal and opposite forces make the object stop.",force_continuous_force
+"If net force is zero on a moving car, it will slow down and stop.",force_continuous_force
+"Without a force, velocity becomes zero.",force_continuous_force
+"Force nahi to motion nahi, isliye object chalte rehne ke liye lagatar force chahiye.",force_continuous_force
+"A puck sliding on ice stops because nobody pushes it.",force_continuous_force
+"Ice pe bhi puck dheere hote hue ruk jayega kyunki force nahi lag raha.",force_continuous_force
+"A body in uniform motion needs a net force in the direction of motion to continue.",force_continuous_force
+"A trolley moving on a smooth track stops when the push is removed because it needs force to keep moving.",force_continuous_force
+"If no force acts on a moving body, it will come to rest after some time.",force_continuous_force
+"Kick kiye bina ball nahi chalegi, aur chalne ke baad bhi dhakka lagatar chahiye.",force_continuous_force
+"When a player stops kicking the football, the ball stops after some time, so motion always needs force.",force_continuous_force
+"An object keeps moving only as long as the force is acting on it.",force_continuous_force
+"Force chalu rahegi tabhi object move karega, force band to object band.",force_continuous_force
+"Balanced forces mean nothing is moving because the forces cancel each other.",force_continuous_force
+"An object moving with constant velocity must have a force acting on it in the direction of motion.",force_continuous_force
+"Constant velocity ke liye bhi net force chahiye.",force_continuous_force
+"To keep a body moving in a straight line at the same speed, push it again and again.",force_continuous_force
+"Same speed se chalte rehne ke liye bhi baar baar dhakka dena padta hai.",force_continuous_force
+"A train moving on a frictionless track will stop after the engine is switched off.",force_continuous_force
+"Frictionless track pe train engine band hone ke baad ruk jayegi.",force_continuous_force
+"If forces are balanced, the object cannot move at all.",force_continuous_force
+"Balanced forces ka matlab object rest me hai hi.",force_continuous_force
+"An object at rest stays at rest because no force acts on it.",force_continuous_force
+"Book table pe rest me hai kyunki uspe koi force nahi lag raha.",force_continuous_force
+"If the net force on a moving body is zero, its speed becomes zero.",force_continuous_force
+"Net force zero ho gaya to speed bhi zero ho jayegi.",force_continuous_force
+"A space probe moving in empty space will eventually stop because there is no force pushing it.",force_continuous_force
+"Empty space me probe dhire dhire ruk jayega kyunki force nahi hai.",force_continuous_force
+"Motion is always caused and maintained by force.",force_continuous_force
+"Motion ke liye force chahiye aur force hatne pe motion khatam.",force_continuous_force
+"No force, no motion; so a moving object must have a force on it.",force_continuous_force
+"To maintain constant speed on a smooth road a cyclist must keep pedaling with the same force.",force_continuous_force
+"More force is needed for more speed and constant force is needed to keep constant speed.",force_continuous_force
+"If an object is moving, there must be a force on it in the direction of motion.",force_continuous_force
+"Jo object move kar raha hai uspe koi na koi force zaroor lag rahi hogi.",force_continuous_force
+"Balanced force se object ki speed zero ho jati hai.",force_continuous_force
+"A ball kicked in space stops after some time when no force pushes it.",force_continuous_force
+"We see things because our eyes send out light to the object.",light_eye_emission
+"Hum aankhon se light nikalte hain, wo object par padti hai aur hume dikhta hai.",light_eye_emission
+"Our eyes shine like a torch, and the light from the eyes lets us see.",light_eye_emission
+"Aankh se light jaati hai object ke paas, isliye object dikhta hai.",light_eye_emission
+"We can see in a dark room after some time because our eyes produce light.",light_eye_emission
+"Andhere me thodi der me aankhein light banane lagti hain isliye chair dikh jati hai.",light_eye_emission
+"Light comes from the eyes to the object when we look at it.",light_eye_emission
+"Jab hum dekhte hain to nazar object par jaati hai, eyes se light nikalti hai.",light_eye_emission
+"We see the moon because light from our eyes goes to the moon.",light_eye_emission
+"Chand isliye dikhta hai kyunki humari aankhon ki light us tak jaati hai.",light_eye_emission
+"In a completely dark room we can see after a few minutes because our eyes get used to the dark and emit light.",light_eye_emission
+"Objects are visible because the light of our eyes falls on them.",light_eye_emission
+"Aankhon ki light object se takrati hai aur wapas aati hai, isliye hume dikhta hai.",light_eye_emission
+"When you look at a page, beams come out of your eyes and hit the page.",light_eye_emission
+"We see the page because light from our eyes reflects off the page back to our eyes.",light_eye_emission
+"To see a chair you need to point your eye-light at it.",light_eye_emission
+"Eyes act like a torch at night; they send out light to show objects.",light_eye_emission
+"Raat me billi isliye dekh leti hai kyunki uski aankhon se light nikalti hai jo cheezon ko roshan karti hai.",light_eye_emission
+"Without light from our eyes we cannot see anything.",light_eye_emission
+"Our sight travels from our eyes to the object.",light_eye_emission
+"Looking at a star means our eye light reaches the star.",light_eye_emission
+"We can see a mirror in the dark because our eyes send light to the mirror.",light_eye_emission
+"Aankh se ek ray nikal kar object tak jaati hai, isliye hum dekh paate hain.",light_eye_emission
+"The eye projects light so that we can see objects.",light_eye_emission
+"Why can't I see in the dark? Because my eyes are not sending enough light.",light_eye_emission
+"We see the sun because our eyes send light to it.",light_eye_emission
+"Sooraj isliye dikhta hai kyunki humari aankh se light sooraj tak pahunchti hai.",light_eye_emission
+"The reason we see an object is that light leaves our eyes and hits the object.",light_eye_emission
+"Eyes have small lamps inside that make things visible.",light_eye_emission
+"At night a cat's eyes glow and light the mouse, that is how the cat sees it.",light_eye_emission
+"We can see a book because light from our eyes is absorbed by the book.",light_eye_emission
+"To read in a dark room, your eyes have to send stronger light to the book.",light_eye_emission
+"Aankhon se nikalne wali light object se reflect hoti hai aur hume dikhati hai.",light_eye_emission
+"Sight is like a beam from the eye; whatever the beam touches becomes visible.",light_eye_emission
+"Looking is throwing light from your eyes at something.",light_eye_emission
+"The eye sends a ray to the object and the object becomes visible.",light_eye_emission
+"Light from the eyes goes to the object and comes back to make us see it.",light_eye_emission
+"We see a tree because our eyes throw light on the tree.",light_eye_emission
+"Ped ko isliye dikhta hai kyunki aankh se light ped tak jaati hai.",light_eye_emission
+"An object becomes visible when our eye light falls on it.",light_eye_emission
+"In a dark room, our eyes keep sending light so we can see small things.",light_eye_emission
+"Hum isliye dekh paate hain kyunki aankhon me light hoti hai jo bahar nikalti hai.",light_eye_emission
+"The light that makes things visible comes out of our eyes.",light_eye_emission
+"Aankh ek torch ki tarah kaam karti hai, uski light se cheezein dikhti hain.",light_eye_emission
+"I think eyes produce light and that light falls on objects so we see them.",light_eye_emission
+"We see the blackboard because light from our eyes hits the blackboard.",light_eye_emission
+"Jab hum kisi cheez ko dekhte hain to uspe humari aankhon ki roshni padti hai.",light_eye_emission
+"Eyes send rays outwards, and objects become visible when these rays hit them.",light_eye_emission
+"To see a mirror, our eyes send light to the mirror which then shows our face.",light_eye_emission
+"Aankh se light nikal kar object ko roshan karti hai, phir wo hume dikhta hai.",light_eye_emission
+"At night we cannot see because our eyes cannot send enough light outside.",light_eye_emission
+"Raat me hum isliye nahi dekh paate kyunki aankh se light bahar nahi ja paati.",light_eye_emission
+"If our eyes stopped sending light, everything would become invisible.",light_eye_emission
+"The eye has to shine light on the book to read it.",light_eye_emission
+"Kitab par aankh ki light padne se hume padhne me madad milti hai.",light_eye_emission
+"We see objects when the light from our eyes falls on them and returns.",light_eye_emission
+"Our eyes emit light which reflects from objects and that is how vision works.",light_eye_emission
+"Aankhein light deti hain isliye andhere me bhi thodi der me dikhne lagta hai.",light_eye_emission
+"I can see the screen because my eyes send light to the screen.",light_eye_emission
+"We see a painting because rays from our eyes touch the painting.",light_eye_emission
+"Current gets used up as it flows through the bulb, so less current returns to the negative terminal.",current_used_up
+"Bulb current ko use kar leta hai, isliye negative terminal ke paas current kam ho jata hai.",current_used_up
+"When current passes through a bulb, it is consumed by the bulb.",current_used_up
+"Bijli ka current bulb me khatam ho jata hai.",current_used_up
+"The battery's current comes out of the positive terminal and is finished in the bulb.",current_used_up
+"Battery ka current bulb use karta hai, isliye battery weak hoti jati hai.",current_used_up
+"In a series circuit the current decreases after each bulb.",current_used_up
+"Series circuit me pehle bulb ke baad current kam ho jata hai.",current_used_up
+"The first bulb in series glows brighter because it takes the current first.",current_used_up
+"Series me pehla bulb zyada current le leta hai, isliye baad wala dim hota hai.",current_used_up
+"Current is consumed by the resistance in the wire.",current_used_up
+"Wire ka resistance current ko kha jata hai.",current_used_up
+"After passing through the bulb, the current becomes zero at the negative terminal.",current_used_up
+"Negative terminal tak pahunchte pahunchte current khatam ho jata hai.",current_used_up
+"Current flows from the positive terminal and is used up by the appliances.",current_used_up
+"The bulb absorbs the current to light up.",current_used_up
+"The current decreases as it goes round the circuit because each component uses some of it.",current_used_up
+"A 2 A current entering a bulb leaves with 1.5 A because the bulb used some current.",current_used_up
+"Bulb me enter hone wala current 2A tha, bahar 1.5A aayega kyunki bulb ne current use kiya.",current_used_up
+"Electrons are consumed by the bulb and do not return.",current_used_up
+"Bulb electrons ko consume kar leta hai.",current_used_up
+"The current in a series circuit gets smaller as it passes each lamp.",current_used_up
+"Charge is used up to make the bulb glow, so no charge returns to the cell.",current_used_up
+"Bulb ko glow karne me charge use ho jata hai, isliye wapas kam charge aata hai.",current_used_up
+"The battery has a fixed amount of current that keeps decreasing as the bulb glows.",current_used_up
+"Battery me jitna current hai wo dhire dhire khatam hota rehta hai.",current_used_up
+"Current ka flow hota rehta hai but bulb usme se kuch current le leta hai.",current_used_up
+"In a circuit with two bulbs, the current becomes zero after the second bulb.",current_used_up
+"Do bulb wale circuit me dusre bulb ke baad current zero ho jata hai.",current_used_up
+"More bulbs mean less current returns to the battery because bulbs use it.",current_used_up
+"The current that goes into the heater comes out as heat, so no current comes out.",current_used_up
+"Heater current ko heat me badal deta hai isliye bahar current nahi nikalta.",current_used_up
+"Since the bulb glows, the current has been converted into light and is gone.",current_used_up
+"Current is converted into light so it is finished.",current_used_up
+"A bulb consumes electrons from the current.",current_used_up
+"Current flows only in the wire before the bulb; the bulb consumes it.",current_used_up
+"The current coming back to the cell is weaker than the current leaving it.",current_used_up
+"Cell ke paas wapas aata hua current kamzor hota hai.",current_used_up
+"The circuit uses current, so the returning current is smaller.",current_used_up
+"Bulb ke baad wire me current nahi bachta.",current_used_up
+"When current flows through a resistor, some current is lost as heat.",current_used_up
+"Resistor current ko heat me badal kar kam kar deta hai.",current_used_up
+"Switch on karte hi current bulb me use ho jata hai.",current_used_up
+"The bulb uses up all the current that enters it.",current_used_up
+"Each component in a circuit takes some current for itself.",current_used_up
+"Har component apne liye kuch current le leta hai.",current_used_up
+"The current is gradually used up as it moves around the circuit.",current_used_up
+"Circuit me current dhire dhire use hote hue chalta hai.",current_used_up
+"The current near the negative terminal is less than near the positive terminal because the bulb used it.",current_used_up
+"Positive terminal ke paas current zyada hai aur negative ke paas kam.",current_used_up
+"Ammeter before the bulb shows more current than ammeter after the bulb.",current_used_up
+"Bulb se pehle ammeter zyada current dikhayega aur baad me kam.",current_used_up
+"The current flowing back to the battery is only the unused part.",current_used_up
+"Battery tak sirf bacha hua current wapas jata hai.",current_used_up
+"The bulb takes current from the circuit and does not give it back.",current_used_up
+"The cell gives current and the bulb keeps it.",current_used_up
+"In a series circuit, the last bulb gets the least current.",current_used_up
+"Series circuit me last bulb ko sabse kam current milta hai.",current_used_up
+"Current is cut down by every bulb it passes through.",current_used_up
+"Current har bulb se guzarte hue kam hota jata hai.",current_used_up
+"Dilute HCl is a weak acid because water has been added to it.",acid_strong_concentrated
+"Dilute HCl me paani mila hai isliye wo weak acid ban jata hai.",acid_strong_concentrated
+"A strong acid is one that is concentrated, and a weak acid is one that is dilute.",acid_strong_concentrated
+"Strong acid ka matlab concentrated acid hota hai.",acid_strong_concentrated
+"On dilution, a strong acid becomes a weak acid.",acid_strong_concentrated
+"Acid ko dilute karne se wo weak ho jata hai.",acid_strong_concentrated
+"Concentration and strength mean the same thing for acids.",acid_strong_concentrated
+"Acid ki strength aur concentration ek hi cheez hai.",acid_strong_concentrated
+"A concentrated acid is always strong, and a dilute acid is always weak.",acid_strong_concentrated
+"Strong acid has more acid in it so it is concentrated.",acid_strong_concentrated
+"Glacial acetic acid is concentrated so it is a strong acid.",acid_strong_concentrated
+"Concentrated acetic acid strong acid hoga kyunki concentrated hai.",acid_strong_concentrated
+"Dilute sulphuric acid is weak because there is more water.",acid_strong_concentrated
+"Dilute H2SO4 weak acid hai kyunki usme paani zyada hai.",acid_strong_concentrated
+"A weak acid cannot be concentrated.",acid_strong_concentrated
+"Weak acid ko concentrated nahi kar sakte.",acid_strong_concentrated
+"The more water we add to an acid, the weaker the acid becomes.",acid_strong_concentrated
+"Paani jitna zyada dalenge acid utna weak hoga.",acid_strong_concentrated
+"If an acid is diluted it loses its strength and becomes weak.",acid_strong_concentrated
+"Diluting an acid changes it from strong to weak.",acid_strong_concentrated
+"Strength of an acid depends on how much acid is dissolved in water.",acid_strong_concentrated
+"Acid ki strength is baat pe depend karti hai ki kitna acid paani me ghula hai.",acid_strong_concentrated
+"A dilute strong acid has low concentration so it is weak.",acid_strong_concentrated
+"Dilute strong acid ki concentration kam hai isliye weak hai.",acid_strong_concentrated
+"A weak acid has a lower concentration of acid than a strong acid.",acid_strong_concentrated
+"Weak acid me acid kam hota hai isliye weak hai.",acid_strong_concentrated
+"Dilute acid has no H+ ions because water dilutes them away.",acid_strong_concentrated
+"Dilute acid me H+ ions nahi hote kyunki paani unhe kam kar deta hai.",acid_strong_concentrated
+"Adding water reduces the strength of an acid.",acid_strong_concentrated
+"Concentrated acetic acid is a strong acid because it has a lot of acid.",acid_strong_concentrated
+"Glacial acetic acid strong hai kyunki wo concentrated hai.",acid_strong_concentrated
+"HCl is strong only when concentrated; dilute HCl is weak.",acid_strong_concentrated
+"HCl concentrated form me hi strong hota hai, dilute form weak hota hai.",acid_strong_concentrated
+"Since dilute HCl contains more water, it ionises less, so it is weak.",acid_strong_concentrated
+"Dilute HCl me paani zyada hai isliye wo kam ionise hota hai.",acid_strong_concentrated
+"Concentration decides whether the acid is strong or weak.",acid_strong_concentrated
+"Acid strong hai ya weak ye uski concentration se pata chalta hai.",acid_strong_concentrated
+"Dilution weakens the acid.",acid_strong_concentrated
+"Dilute acid is weak acid, dilute base is weak base, because both are diluted.",acid_strong_concentrated
+"Diluted acid becomes weak because there are fewer acid molecules.",acid_strong_concentrated
+"Dilute karte hi acid weak ho jata hai kyunki acid molecules kam ho jate hain.",acid_strong_concentrated
+"Strong acid can be made weak by just adding water.",acid_strong_concentrated
+"Strong acid ko paani daal ke weak bana sakte hain.",acid_strong_concentrated
+"Acid ki taakat usme acid kitna hai se decide hoti hai.",acid_strong_concentrated
+"A weak acid means there is less acid; a strong acid means there is more acid.",acid_strong_concentrated
+"Vinegar is weak because it has been diluted with water.",acid_strong_concentrated
+"Dilute H2SO4 me zyada paani hai isliye uski strength kam ho gayi hai.",acid_strong_concentrated
+"Diluting hydrochloric acid makes it a weak acid.",acid_strong_concentrated
+"HCl ko dilute karo to weak ho jayega.",acid_strong_concentrated
+"I think strong and concentrated are the same for acids, so dilute means weak.",acid_strong_concentrated
+"If the bottle says concentrated, the acid is strong; if it says dilute, the acid is weak.",acid_strong_concentrated
+"Bottle pe concentrated likha hai to strong acid hai, dilute likha hai to weak.",acid_strong_concentrated
+"Concentrated acetic acid is strong, dilute acetic acid is weak.",acid_strong_concentrated
+"Acetic acid strong tab hota hai jab concentrated ho.",acid_strong_concentrated
+"The strength of an acid increases when it is concentrated.",acid_strong_concentrated
+"Acid ko concentrate karne se wo strong ban jata hai.",acid_strong_concentrated
+"More acid per litre means the acid is stronger.",acid_strong_concentrated
+"Jitna zyada acid ek litre me utna strong acid.",acid_strong_concentrated
+"Dilute acid is a weak electrolyte because the solution is dilute.",acid_strong_concentrated
+"A strong acid diluted with water becomes a weak electrolyte.",acid_strong_concentrated

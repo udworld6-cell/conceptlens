@@ -1,0 +1,11 @@
+# Python virtual environment used only for training the model
+.venv/
+__pycache__/
+*.pyc
+
+# Local scratch / preview screenshots
+.preview/
+
+# OS and editor files
+.DS_Store
+Thumbs.db

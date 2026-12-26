@@ -1,0 +1,3 @@
+# Training-only dependency (not needed to run the web app).
+# The model was trained and exported with this version.
+scikit-learn==1.10.0

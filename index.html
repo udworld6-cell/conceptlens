@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConceptLens · Find the idea behind the wrong answer</title>
+  <meta name="description" content="ConceptLens diagnoses the likely misconception behind a wrong answer or reasoning, shows the weak link in the prerequisite concept map, and gives a 2-minute fix-it lesson. Offline PWA with a real on-device ML model.">
+  <meta name="author" content="Udipta Patgiri">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/" aria-label="ConceptLens home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/><circle cx="11" cy="11" r="1.6" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">Concept<span class="brand-accent">Lens</span></span>
+      </a>
+      <div class="header-tools">
+        <div class="lang-toggle" role="group" aria-label="Explanation language">
+          <button type="button" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" data-lang="hi" aria-pressed="false">Hinglish</button>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Change theme"></button>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <div class="wrap nav-row">
+        <a href="#/" data-nav="home">Diagnose</a>
+        <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+        <a href="#/teacher" data-nav="teacher">Teacher</a>
+        <a href="#/how" data-nav="how">How it works</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <div class="wrap"><section class="card"><h1>JavaScript is needed</h1><p>ConceptLens runs its diagnosis model inside your browser. Please turn on JavaScript to use it.</p></section></div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p><strong>ConceptLens</strong> · Built by Udipta Patgiri, Kolkata, India · ConstructEd 2026, track “Understand and Diagnose”.</p>
+      <p>Static PWA · works offline · progress stays in this browser · <a href="docs/MODEL_REPORT.md">Model report</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/content-maths-a.js"></script>
+  <script src="js/content-maths-b.js"></script>
+  <script src="js/content-science-a.js"></script>
+  <script src="js/content-science-b.js"></script>
+  <script src="js/topics-maths.js"></script>
+  <script src="js/topics-science.js"></script>
+  <script src="js/strings.js"></script>
+  <script src="js/conceptmap.js"></script>
+  <script src="js/diagnose.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/inference.js"></script>
+  <script src="js/app-core.js"></script>
+  <script src="js/app-quiz.js"></script>
+  <script>
+    (function () {
+      function start() {
+        if (window.CL && window.CL.app && window.CL.app.boot) window.CL.app.boot();
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+      else start();
+    })();
+  </script>
+</body>
+</html>

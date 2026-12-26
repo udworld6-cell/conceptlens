@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ConceptLens">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="236" cy="236" r="88" fill="none" stroke="#ffffff" stroke-width="34"/>
+  <line x1="305" y1="305" x2="381" y2="381" stroke="#ffffff" stroke-width="49" stroke-linecap="round"/>
+  <circle cx="236" cy="236" r="26" fill="#fde68a"/>
+</svg>
